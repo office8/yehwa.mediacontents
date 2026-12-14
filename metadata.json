@@ -1,0 +1,6 @@
+{
+  "name": "예산예화여자고등학교 미디어콘텐츠과",
+  "description": "2026 신입생 예비소집을 위한 예산예화여자고등학교 미디어콘텐츠과 인터랙티브 학과 소개 스튜디오",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
